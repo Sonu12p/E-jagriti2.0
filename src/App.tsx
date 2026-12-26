@@ -5,7 +5,7 @@ import './App.css';
 function App() {
   return (
     <div className="App">
-      'E-Jagriti'
+      'E-Jagriti Clone'
     </div>
   );
 }
